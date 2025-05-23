@@ -9,6 +9,8 @@ function culc(sum, education, essential, select){
     var essential_max = 66;     //必修単位数の必要要件
     var select_max = 30;        //選択単位数の必要要件
 
+    //コースが増えたら、必要要件の変数を配列にし、条件分岐を行う
+
     var shortage_sum = sum_max - sum;       //合計の不足単位
     var shortage_education = education_max - education;     //教養の不足単位
     var shortage_essential = essential_max - essential;     //必修の不足単位
