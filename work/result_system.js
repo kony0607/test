@@ -16,3 +16,24 @@ function culc(sum, education, essential, select){
     var shortage_essential = essential_max - essential;     //必修の不足単位
     var shortage_select = select_max - select;      //選択の不足単位
 }
+
+
+var radios;
+var output;
+
+const radios = document.querySelectorAll('input[name="mode_change"]');
+const output = document.getElementById('output');
+
+function mode_change(){
+    radios.forEach(radio => {
+        radio.addEventListener('change', () =>{
+            if(radio.checked){
+                if(radio.value === "guraduation"){
+                    output.textContent = "a";
+                }else if(radio.value === "labo"){
+                    output.textContent = "b";
+                }
+            }
+        });
+    });
+}
