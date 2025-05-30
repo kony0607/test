@@ -1,0 +1,18 @@
+body{
+    display:flex;
+    min-height:220vh;
+}
+
+header{
+    width:300px;
+    text-align:center;
+    background-color: #8dccdf;
+    color: #fff;
+}
+
+div{
+    flex:1;
+    background-color: #fff;
+    text-align: left;
+    margin-left: 15px;
+}
