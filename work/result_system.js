@@ -18,36 +18,25 @@ function culc(sum, education, essential, select){
 }
 
 
-// const radios = document.querySelectorAll('input[name="mode_change"]');
-// const output = document.getElementById('output');
-
-// function mode_change(){
-//     radios.forEach(radio => {
-//         radio.addEventListener('change', () =>{
-//             if(radio.checked){
-//                 if(radio.value === "guraduation"){
-//                     output.textContent = "a";
-//                 }else if(radio.value === "labo"){
-//                     output.textContent = "b";
-//                 }
-//             }
-//         });
-//     });
-// }
-
 document.addEventListener("DOMContentLoaded", () => {
     const radios = document.querySelectorAll('input[name="mode_change"]');
-    const output = document.getElementById('output');
+    const graduationTable = document.getElementById('graduation-table');
+    const laboTable = document.getElementById('labo-table');
 
     radios.forEach(radio => {
         radio.addEventListener('change', () => {
-            if (radio.checked) {
-                if (radio.value === "guraduation") {
-                    output.textContent = "卒業要件が選択されました。";
-                } else if (radio.value === "labo") {
-                    output.textContent = "研究室配属要件が選択されました。";
-                }
+            // すべて非表示に初期化
+            graduationTable.classList.add("hidden");
+            laboTable.classList.add("hidden");
+
+            // 選択に応じて表示切り替え
+            if (radio.value === "graduation") {
+                graduationTable.classList.remove("hidden");
+            } else if (radio.value === "labo") {
+                laboTable.classList.remove("hidden");
             }
         });
     });
 });
+
+

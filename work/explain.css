@@ -1,4 +1,47 @@
 input[type="radio"]{
     transform: scale(1.5);
-    margin: 10px;
+    margin: 20px;
+}
+
+/* 表のスタイル */
+.info-table {
+    width: 100%;
+    max-width: 600px;
+    border-collapse: collapse;
+    font-family: sans-serif;
+    font-size: 16px;
+    background-color: #fdfdfd;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.info-table th {
+    background-color: #4CAF50;
+    color: white;
+    text-align: left;
+}
+
+.info-table th,
+.info-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+.info-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* 表の中央配置 */
+.centered {
+  display: flex;
+  justify-content: center; /* 横中央 */
+  align-items: center;     /* 縦中央 */
+  height: 100vh;           /* ビューポートの高さ */
+  width: 100vw;            /* 横幅も100% */
+  box-sizing: border-box;  /* 余白も含める */
+}
+
+
+/* 非表示にする */
+.hidden {
+    display: none;
 }
