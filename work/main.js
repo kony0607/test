@@ -31,3 +31,5 @@ document.addEventListener("DOMContentLoaded", () => {
     location.href = "explain.html" + query;
   });
 });
+
+// const grade = document.getElementById()
