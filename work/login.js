@@ -11,3 +11,12 @@ function togglePasswordVisibility() {
     showPasswordButton.textContent = "表示";
   }
 }
+
+//指定された画面のみ表示、他を非表示にする
+function showScreen(screenId) {
+  const screens = document.querySelectorAll('.screen');
+  screens.forEach(screen => screen.style.display = 'none');
+
+  const target = document.getElementById(screenId);
+  if (target) target.style.display = 'block';
+}
