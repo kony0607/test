@@ -18,22 +18,36 @@ function culc(sum, education, essential, select){
 }
 
 
-var radios;
-var output;
+// const radios = document.querySelectorAll('input[name="mode_change"]');
+// const output = document.getElementById('output');
 
-const radios = document.querySelectorAll('input[name="mode_change"]');
-const output = document.getElementById('output');
+// function mode_change(){
+//     radios.forEach(radio => {
+//         radio.addEventListener('change', () =>{
+//             if(radio.checked){
+//                 if(radio.value === "guraduation"){
+//                     output.textContent = "a";
+//                 }else if(radio.value === "labo"){
+//                     output.textContent = "b";
+//                 }
+//             }
+//         });
+//     });
+// }
 
-function mode_change(){
+document.addEventListener("DOMContentLoaded", () => {
+    const radios = document.querySelectorAll('input[name="mode_change"]');
+    const output = document.getElementById('output');
+
     radios.forEach(radio => {
-        radio.addEventListener('change', () =>{
-            if(radio.checked){
-                if(radio.value === "guraduation"){
-                    output.textContent = "a";
-                }else if(radio.value === "labo"){
-                    output.textContent = "b";
+        radio.addEventListener('change', () => {
+            if (radio.checked) {
+                if (radio.value === "guraduation") {
+                    output.textContent = "卒業要件が選択されました。";
+                } else if (radio.value === "labo") {
+                    output.textContent = "研究室配属要件が選択されました。";
                 }
             }
         });
     });
-}
+});
