@@ -20,3 +20,9 @@ function showScreen(screenId) {
   const target = document.getElementById(screenId);
   if (target) target.style.display = 'block';
 }
+
+const Login = document.getElementById('logindesu')
+Login.addEventListener('click', () => {
+  console.log('login')
+  location.href = 'main.html';
+})
