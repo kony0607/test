@@ -1,11 +1,10 @@
 var required_sub_sum //必修
-var Select_sub_sum //選択
+var select_sub_sum //選択
 var general_sub_sum //教養
-var specialized_sub_sum //専門科目数
 
-
-const GeneralSubs = document.getElementsByName()//教養
-const SpecializedSubs = document.getElementsByName() //専門
+const GeneralSubs = document.getElementsByName('kyou')//教養
+const RequiredSubs = document.getElementsByName('senhitu') //専門必修
+const SelectSubs = document.getElementsByName("sensen") //専門選択
 const Grade = document.getElementById('grade')
 
 
@@ -18,13 +17,19 @@ nextBottun.addEventListener('click', () => {
         }
     }
 
-    for(var i = 0; i < GeneralSubs.length; i++) {
-        if (SpecializedSubs[i].checed) {
-            
+    for(var i = 0; i < RequiredSubs.length; i++) {
+        if (RequiredSubs[i].checed) {
+            required_sub_sum += RequiredSubs[i].value
         }
     }
 
-    // location.href = ''
+    for(var i = 0; i < SelectSubs.length; i++) {
+        if (SelectSubs[i].checed) {
+            select_sub_sum += SelectSubs[i].value
+        }
+    }
+
+    location.href = ''
 })
 
 
