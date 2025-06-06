@@ -1,4 +1,13 @@
 document.addEventListener("DOMContentLoaded", () => {
+  //クエリパラメータを取得
+  const query = location.search 
+  var value = query.split('/');
+
+  const general = value[1]
+  const required = value[2]
+  const select = value[3]
+
+
   const radios = document.querySelectorAll('input[name="mode_change"]');
   const graduationTable = document.getElementById('graduation-table');
   const laboTable = document.getElementById('labo-table');
@@ -16,9 +25,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  const general = parseInt(localStorage.getItem('general_sub_sum')) || 0;
-  const required = parseInt(localStorage.getItem('required_sub_sum')) || 0;
-  const select = parseInt(localStorage.getItem('select_sub_sum')) || 0;
+  // const general = parseInt(localStorage.getItem('general_sub_sum')) || 0;
+  // const required = parseInt(localStorage.getItem('required_sub_sum')) || 0;
+  // const select = parseInt(localStorage.getItem('select_sub_sum')) || 0;
 
   const GENERAL_MAX = 31;
   const GRADUATION_REQUIRED_MAX = 66;
