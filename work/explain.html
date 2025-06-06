@@ -1,65 +1,44 @@
 <!DOCTYPE html>
-<html lang="ja" dir="ltr">
+<html lang="ja">
 <head>
-    <meta charset="utf-8">
-    <title>explain</title> 
-    <link href="explain.css" rel="stylesheet" />
+  <meta charset="utf-8">
+  <title>explain</title> 
+  <link href="explain.css" rel="stylesheet" />
 </head>
-<body style="background-color:white;">
-    <label>
-        <input type="radio" id="graduation" name="mode_change" value="graduation">
-        卒業要件
-    </label>
-    <br>
-    <label>
-        <input type="radio" id="labo" name="mode_change" value="labo">
-        研究室配属要件
-    </label>
+<body>
+  <label><input type="radio" name="mode_change" value="graduation"> 卒業要件</label><br>
+  <label><input type="radio" name="mode_change" value="labo"> 研究室配属要件</label>
 
-    <div id="output" style="margin-top: 20px; font-size: 20px;"></div>
+  <div id="output" style="margin-top: 20px; font-size: 20px;"></div>
 
-    <!-- 表を格納する要素たち（最初は非表示） -->
-    <div id="graduation-table" class="table-wrapper hidden">
-        <table class="info-table">
-            <thead>
-                <tr>
-                    <th>合計単位数</th>
-                    <th></th>
-                </tr>
-                <tr>
-                    <th>○単位足りません</th>
-                    <th></th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>教養科目</td><td>5/31単位</td></tr>
-                <tr><td>専門・必修</td><td>5/66単位</td></tr>
-                <tr><td>専門・選択</td><td>5/30単位</td></tr>
-    </tbody>
-</table>
+  <div id="graduation-table" class="table-wrapper hidden">
+    <table class="info-table">
+      <thead>
+        <tr><th>合計単位数</th><th></th></tr>
+        <tr><th>○単位足りません</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>教養科目</td><td><span id="graduation-general-value"></span></td></tr>
+        <tr><td>専門・必修</td><td><span id="graduation-required-value"></span></td></tr>
+        <tr><td>専門・選択</td><td><span id="graduation-select-value"></span></td></tr>
+      </tbody>
+    </table>
+  </div>
 
+  <div id="labo-table" class="table-wrapper hidden">
+    <table class="info-table">
+      <thead>
+        <tr><th>合計単位数</th><th></th></tr>
+        <tr><th>○単位足りません</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>教養科目</td><td><span id="labo-general-value"></span></td></tr>
+        <tr><td>専門・必修</td><td><span id="labo-required-value"></span></td></tr>
+        <tr><td>専門・選択</td><td><span id="labo-select-value"></span></td></tr>
+      </tbody>
+    </table>
+  </div>
 
-    </div>
-
-    <div id="labo-table" class="table-wrapper hidden">
-        <table class="info-table">
-            <thead>
-                <tr>
-                    <th>合計単位数</th>
-                    <th></th>
-                </tr>
-                <tr>
-                    <th>○単位足りません</th>
-                    <th></th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr><td>教養科目</td><td>0/31単位</td></tr>
-                <tr><td>専門・必修</td><td>0/66単位</td></tr>
-                <tr><td>専門・選択</td><td>0/30単位</td></tr>
-    </tbody>
-    </div>
-
-    <script src="result_system.js"></script>
+  <script src="result_system.js"></script>
 </body>
 </html>
