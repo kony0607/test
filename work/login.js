@@ -1,16 +1,32 @@
-var showPasswordButton = document.getElementById("showPasswordButton");
-showPasswordButton.addEventListener("click", togglePasswordVisibility);
+// var showPasswordButton = document.getElementById("showPasswordButton");
+// showPasswordButton.addEventListener("click", togglePasswordVisibility);
 
-function togglePasswordVisibility() {
-  var passwordInput = document.getElementById("passwordInput");
-  if (passwordInput.type === "password") {
-    passwordInput.type = "text";
-    showPasswordButton.textContent = "非表示";
-  } else {
-    passwordInput.type = "password";
-    showPasswordButton.textContent = "表示";
-  }
-}
+// function togglePasswordVisibility() {
+//   var passwordInput = document.getElementById("passwordInput");
+//   if (passwordInput.type === "password") {
+//     passwordInput.type = "text";
+//     showPasswordButton.textContent = "非表示";
+//   } else {
+//     passwordInput.type = "password";
+//     showPasswordButton.textContent = "表示";
+//   }
+// }
+
+document.addEventListener('DOMContentLoaded', function(event) {
+
+  const targetElement = document.getElementById('passwordInput');
+  const triggerElement = document.getElementById('inputCheckbox');
+
+  triggerElement.addEventListener('change', function(event) {
+    if ( this.checked ) {
+      targetElement.setAttribute('type', 'text');
+    } else {
+      targetElement.setAttribute('type', 'password');
+    }
+  }, false);
+
+}, false);
+
 
 // 指定された画面のみ表示、他を非表示にする
 function showScreen(screenId) {
