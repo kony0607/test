@@ -22,10 +22,14 @@ document.addEventListener("DOMContentLoaded", () => {
       select_sub_sum += parseInt(item.value) || 0;
     });
 
-    localStorage.setItem('general_sub_sum', general_sub_sum.toString());
-    localStorage.setItem('required_sub_sum', required_sub_sum.toString());
-    localStorage.setItem('select_sub_sum', select_sub_sum.toString());
+    // localStorage.setItem('general_sub_sum', general_sub_sum.toString());
+    // localStorage.setItem('required_sub_sum', required_sub_sum.toString());
+    // localStorage.setItem('select_sub_sum', select_sub_sum.toString());
 
-    location.href = "explain.html";
+    // var query = "?general_num=" + general_sub_sum + "&required_num=" + required_sub_sum + "&select_num=" + select_sub_sum
+    var query = "?/" + general_sub_sum + "/" + required_sub_sum + "/" + select_sub_sum
+    location.href = "explain.html" + query;
   });
 });
+
+// const grade = document.getElementById()

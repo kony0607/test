@@ -17,9 +17,9 @@
       <input type="text" id="username" name="username" required> 
       </div>
       <div class="form-group">
-      <label for="password">半角英数字4桁パスワード</label>
+      <label for="inputPassword">半角英数字4桁パスワード</label>
       <input type="password" pattern="^[a-zA-Z0-9]+$" maxlength="4" id="passwordInput" name="password" required>
-      <button id="showPasswordButton">表示</button>
+      <label for="inputCheckbox"><input id="inputCheckbox" type="checkbox"> パスワードを表示する</label>      
       </div>        
       <button type="submit" onclick="showScreen('main-screen')" id="logindesu">ログイン</button>
     </form>
