@@ -36,11 +36,24 @@ header label {
     cursor: pointer;
 }
 
-/* メインエリア */
+/* メインエリア
 div {
     flex: 1;
     padding: 20px;
     box-sizing: border-box;
+} */
+
+/* 共通ではなく、外側のdivにだけ margin-left を与える */
+#main-content {
+    flex: 1;
+    background-color: #fff;
+    text-align: left;
+    margin-left: 20px;
+}
+
+/* 入れ子の div はズレないように margin をリセット */
+#main-content div {
+    margin-left: 0;
 }
 
 /* カテゴリごとのセクション */
@@ -132,5 +145,4 @@ div {
     margin-bottom: 6px;
     cursor: pointer;
 }
-
 
