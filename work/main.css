@@ -1,18 +1,149 @@
-body{
-    display:flex;
-    min-height:500vh;
+/* 全体レイアウト */
+body {
+    display: flex;
+    margin: 0;
+    font-family: "Helvetica Neue", sans-serif;
+    background-color: #f4f6f8;
 }
 
-header{
-    width:300px;
-    text-align:center;
-    background-color: #8dccdf;
-    color: #fff;
+/* サイドバー */
+header {
+    width: 280px;
+    min-height: 100vh;
+    background-color: #0077b6;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    overflow-y: auto;
 }
 
-div{
-    flex:1;
+header h2 {
+    font-size: 18px;
+    margin-top: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 5px;
+}
+
+/* フィルター内のチェックボックス */
+header input[type="checkbox"] {
+    margin-right: 6px;
+}
+header label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+/* メインエリア
+div {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+} */
+
+/* 共通ではなく、外側のdivにだけ margin-left を与える */
+#main-content {
+    flex: 1;
     background-color: #fff;
     text-align: left;
-    margin-left: 15px;
+    margin-left: 20px;
 }
+
+/* 入れ子の div はズレないように margin をリセット */
+#main-content div {
+    margin-left: 0;
+}
+
+/* カテゴリごとのセクション */
+#education, #specialised {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 各講義カテゴリ */
+#education > div,
+#specialised > div > div {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-left: 5px solid #0077b6;
+    padding: 15px 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#education > div > input[type="checkbox"],
+#specialised input[type="checkbox"] {
+    margin-right: 6px;
+    margin-bottom: 5px;
+}
+
+#education > div > div::before,
+#specialised > div > div::before {
+    content: attr(data-title);
+    display: block;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+
+/* 講義タイトルをラベルで包むとクリックしやすい */
+#education ,#specialised .category label {
+    display: block;
+    margin-bottom: 4px;
+    cursor: pointer;
+}
+
+/* 決定ボタン */
+#next {
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #0077b6;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#next:hover {
+    background-color: #005f8e;
+}
+
+#liberal-arts {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#liberal-essential, #liberal-select {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-left: 5px solid #0077b6;
+    padding: 15px 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.year-group {
+    margin-top: 15px;
+    padding-left: 10px;
+}
+
+.year-group h4 {
+    margin: 10px 0 5px;
+    color: #0077b6;
+}
+
+#liberal-arts label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+

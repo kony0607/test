@@ -8,252 +8,269 @@
 <body>
     <header>
         </br></br>
-        <input type="checkbox" name="syurui" value="senmon" id="chk-senmon">専門</br>
-        <input type="checkbox" name="syurui" value="kyoyou" id="chk-kyoyou">教養</br></br>
+        <label><input type="checkbox" name="syurui" value="senmon" id="chk-senmon">専門</br></label>
+        <label><input type="checkbox" name="syurui" value="kyoyou" id="chk-kyoyou">教養</br></br></label>
 
 
-        <input type="checkbox" name="takuhitu" value="hisyu" id="chk-hisyu">必修</br>
-        <input type="checkbox" name="takuhitu" value="sentaku" id="chk-sentaku">選択</br></br>
+        <label><input type="checkbox" name="takuhitu" value="hisyu" id="chk-hisyu">必修</br></label>
+        <label><input type="checkbox" name="takuhitu" value="sentaku" id="chk-sentaku">選択</br></br></label>
 
-        <input type="checkbox" name="gakunen" value="1" id="chk-one">１年</br>
-        <input type="checkbox" name="gakunen" value="2" id="chk-two">２年</br>
-        <input type="checkbox" name="gakunen" value="3" id="chk-three">３年</br></br>
-        <input type="checkbox" name="gakunen" value="4" id="chk-four">４年</br></br></br>
+        <label><input type="checkbox" name="gakunen" value="1" id="chk-one">１年</br></label>
+        <label><input type="checkbox" name="gakunen" value="2" id="chk-two">２年</br></label>
+        <label><input type="checkbox" name="gakunen" value="3" id="chk-three">３年</br></label>
+        <label><input type="checkbox" name="gakunen" value="4" id="chk-four">４年</br></br></br></label>
 
     </header>
 
-    <div>
+    <div id="main-content">
         講義名</br></br>
         <div id="education">
+            <input type="text" id="search-box" placeholder="講義名で検索" style="width: 300px; padding: 5px; margin-bottom: 15px;"></br>
+
+            <div id="culture">
             ・文化</br>
             <label><input type="checkbox" name="kyou" value="2">心の理解</br></label>
-            <input type="checkbox" name="kyou" value="2">日本の文学</br>
-            <input type="checkbox" name="kyou" value="2">欧米の思想と文化</br>
-            <input type="checkbox" name="kyou" value="2">欧米の言語論</br>
-            <input type="checkbox" name="kyou" value="2">欧米の歴史と文化</br>
-            <input type="checkbox" name="kyou" value="2">日本事情A</br>
-            <input type="checkbox" name="kyou" value="2">心と表象</br>
-            <input type="checkbox" name="kyou" value="2">哲学の世界</br>
-            <input type="checkbox" name="kyou" value="2">日本の思想と文化</br>
-            <input type="checkbox" name="kyou" value="2">芸術の世界</br>
-            <input type="checkbox" name="kyou" value="2">ジェンダーの歴史と文化</br>
-            <input type="checkbox" name="kyou" value="2">ジェンダーの歴史と現在</br>
-            <input type="checkbox" name="kyou" value="2">大学の歴史と現在</br>
-            <input type="checkbox" name="kyou" value="2">英語で学ぶ日本の文化</br>
-            <input type="checkbox" name="kyou" value="2">言葉の世界</br>
-            <input type="checkbox" name="kyou" value="2">欧米の文学</br>
-            <input type="checkbox" name="kyou" value="2">日本事情B</br>
-            <input type="checkbox" name="kyou" value="2">女性と科学の関係史</br>
-            <input type="checkbox" name="kyou" value="2">英語で学ぶ日本の文化</br>
-            <input type="checkbox" name="kyou" value="2">図書館への招待</br>
-            <input type="checkbox" name="kyou" value="2">岩手大学ミュージアム学</br>
-            <input type="checkbox" name="kyou" value="2">倫理学の世界</br></br>
-            ・社会</br>
-            <input type="checkbox" name="kyou" value="2">現代社会と経済</br>
-            <input type="checkbox" name="kyou" value="2">経済のしくみ</br>
-            <input type="checkbox" name="kyou" value="2">現代政治を見る眼</br>
-            <input type="checkbox" name="kyou" value="2">現代社会の社会学</br>
-            <input type="checkbox" name="kyou" value="2">対人関係の心理学</br>
-            <input type="checkbox" name="kyou" value="2">社会的人間論</br>
-            <input type="checkbox" name="kyou" value="2">現代の諸問題</br>
-            <input type="checkbox" name="kyou" value="2">市民生活と法</br>
-            <input type="checkbox" name="kyou" value="2">憲法</br>
-            <input type="checkbox" name="kyou" value="2">地域と生活</br>
-            <input type="checkbox" name="kyou" value="2">公共社会</br>
-            <input type="checkbox" name="kyou" value="2">多文化コミュニケーションA</br>
-            <input type="checkbox" name="kyou" value="2">現代社会と経済</br>
-            <input type="checkbox" name="kyou" value="2">市民と政治</br>
-            <input type="checkbox" name="kyou" value="2">知的財産入門</br>
-            <input type="checkbox" name="kyou" value="2">知的ワークショップ</br>
-            <input type="checkbox" name="kyou" value="2">ボランティアとリーダーシップ</br>
-            <input type="checkbox" name="kyou" value="2">キャリアデザイン実践</br>
-            <input type="checkbox" name="kyou" value="2">キャリアを考える多文化コミュニケーションB</br>
+            <label><input type="checkbox" name="kyou" value="2">日本の文学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">欧米の思想と文化</br></label>
+            <label><input type="checkbox" name="kyou" value="2">欧米の言語論</br></label>
+            <label><input type="checkbox" name="kyou" value="2">欧米の歴史と文化</br></label>
+            <label><input type="checkbox" name="kyou" value="2">日本事情A</br></label>
+            <label><input type="checkbox" name="kyou" value="2">心と表象</br></label></label>
+            <label><input type="checkbox" name="kyou" value="2">哲学の世界</br></label>
+            <label><input type="checkbox" name="kyou" value="2">日本の思想と文化</br></label>
+            <label><input type="checkbox" name="kyou" value="2">芸術の世界</br></label>
+            <label><input type="checkbox" name="kyou" value="2">ジェンダーの歴史と文化</br></label>
+            <label><input type="checkbox" name="kyou" value="2">ジェンダーの歴史と現在</br></label>
+            <label><input type="checkbox" name="kyou" value="2">大学の歴史と現在</br></label>
+            <label><input type="checkbox" name="kyou" value="2">英語で学ぶ日本の文化</br></label>
+            <label><input type="checkbox" name="kyou" value="2">言葉の世界</br></label>
+            <label><input type="checkbox" name="kyou" value="2">欧米の文学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">日本事情B</br></label>
+            <label><input type="checkbox" name="kyou" value="2">女性と科学の関係史</br></label>
+            <label><input type="checkbox" name="kyou" value="2">英語で学ぶ日本の文化</br></label>
+            <label><input type="checkbox" name="kyou" value="2">図書館への招待</br></label>
+            <label><input type="checkbox" name="kyou" value="2">岩手大学ミュージアム学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">倫理学の世界</label></br></br>
+            </div>
+            <div id="society">
+                ・社会</br>
+            <label><input type="checkbox" name="kyou" value="2">現代社会と経済</br></label>
+            <label><input type="checkbox" name="kyou" value="2">経済のしくみ</br></label>
+            <label><input type="checkbox" name="kyou" value="2">現代政治を見る眼</br></label>
+            <label><input type="checkbox" name="kyou" value="2">現代社会の社会学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">対人関係の心理学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">社会的人間論</br></label>
+            <label><input type="checkbox" name="kyou" value="2">市民生活と法</br></label>
+            <label><input type="checkbox" name="kyou" value="2">憲法</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地域と生活</br></label>
+            <label><input type="checkbox" name="kyou" value="2">多文化コミュニケーションA</br></label>
+            <label><input type="checkbox" name="kyou" value="2">現代社会と経済</br></label>
+            <label><input type="checkbox" name="kyou" value="2">市民と政治</br></label>
+            <label><input type="checkbox" name="kyou" value="2">知的財産入門</br></label>
+            <label><input type="checkbox" name="kyou" value="2">知的ワークショップ</br></label>
+            <label><input type="checkbox" name="kyou" value="2">ボランティアとリーダーシップ</br></label>
+            <label><input type="checkbox" name="kyou" value="2">キャリアデザイン実践</br></label>
+            <label><input type="checkbox" name="kyou" value="2">キャリアを考える多文化コミュニケーションB</br></br></label>
+            </div>
 
-            ・自然・科学技術</br>
-            <input type="checkbox" name="kyou" value="2">自然のしくみ</br>
-            <input type="checkbox" name="kyou" value="2">生命のしくみ</br>
-            <input type="checkbox" name="kyou" value="2">宇宙のしくみ</br>
-            <input type="checkbox" name="kyou" value="2">物質の世界</br>
-            <input type="checkbox" name="kyou" value="2">数理のひろがり</br>
-            <input type="checkbox" name="kyou" value="2">自然と数理</br>
-            <input type="checkbox" name="kyou" value="2">くらしと科学技術</br>
-            <input type="checkbox" name="kyou" value="2">自然と数理の世界</br>
-            <input type="checkbox" name="kyou" value="2">科学と技術の歴史</br>
-            <input type="checkbox" name="kyou" value="2">自然と法則</br></br>
+            <div id ="nature">
+            ・自然・自然科学技術</br>
+            <label><input type="checkbox" name="kyou" value="2">自然のしくみ</br></label>
+            <label><input type="checkbox" name="kyou" value="2">生命のしくみ</br></label>
+            <label><input type="checkbox" name="kyou" value="2">宇宙のしくみ</br></label>
+            <label><input type="checkbox" name="kyou" value="2">物質の世界</br></label>
+            <label><input type="checkbox" name="kyou" value="2">数理のひろがり</br></label>
+            <label><input type="checkbox" name="kyou" value="2">自然と数理</br></label>
+            <label><input type="checkbox" name="kyou" value="2">くらしと科学技術</br></label>
+            <label><input type="checkbox" name="kyou" value="2">自然と数理の世界</br></label>
+            <label><input type="checkbox" name="kyou" value="2">科学と技術の歴史</br></label>
+            <label><input type="checkbox" name="kyou" value="2">自然と法則</br></br></label>
+            </div>
 
-            ・地域科目・地域課題演習科目</br>
-            <input type="checkbox" name="kyou" value="2">環境マネジメント実践学</br>
-            <input type="checkbox" name="kyou" value="2">東北の歴史</br>
-            <input type="checkbox" name="kyou" value="2">持続可能なコミュニティーづくり実践学</br>
-            <input type="checkbox" name="kyou" value="2">宮沢賢治の世界</br>
-            <input type="checkbox" name="kyou" value="2">地元の企業に学ぶESD</br>
-            <input type="checkbox" name="kyou" value="2">岩手の研究</br>
-            <input type="checkbox" name="kyou" value="2">危機管理と復興</br>
-            <input type="checkbox" name="kyou" value="2">地場産業・企業論</br>
-            <input type="checkbox" name="kyou" value="2">海外研修-世界から地域を考える-</br>
-            <input type="checkbox" name="kyou" value="2">地元の企業に学ぶESD</br>
-            <input type="checkbox" name="kyou" value="2">自然災害と社会</br>
-            <input type="checkbox" name="kyou" value="2">地域マネジメント課題演習</br>
-            <input type="checkbox" name="kyou" value="2">地域防災課題演習</br>
-            <input type="checkbox" name="kyou" value="2">地域グローバル課題演習</br>
-            <input type="checkbox" name="kyou" value="2">地域クリエイト課題演習</br>
-            <input type="checkbox" name="kyou" value="2">三陸の研究</br></br>
+            <div id ="local">
+            ・地域科目・地域課題演習科目 </br>
+            <label><input type="checkbox" name="kyou" value="2">環境マネジメント実践学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">東北の歴史</br></label>
+            <label><input type="checkbox" name="kyou" value="2">持続可能なコミュニティーづくり実践学</br></label>
+            <label><input type="checkbox" name="kyou" value="2">宮沢賢治の世界</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地元の企業に学ぶESD</br></label>
+            <label><input type="checkbox" name="kyou" value="2">岩手の研究</br></label>
+            <label><input type="checkbox" name="kyou" value="2">危機管理と復興</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地場産業・企業論</br></label>
+            <label><input type="checkbox" name="kyou" value="2">海外研修-世界から地域を考える-</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地元の企業に学ぶESD</br></label>
+            <label><input type="checkbox" name="kyou" value="2">自然災害と社会</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地域マネジメント課題演習</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地域防災課題演習</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地域グローバル課題演習</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地域クリエイト課題演習</br></label>
+            <label><input type="checkbox" name="kyou" value="2">三陸の研究</br></br></label>
+            </div>
 
+            <div id="environment">
             ・環境</br>
-            <input type="checkbox" name="kyou" value="2">「環境」を考える</br>
-            <input type="checkbox" name="kyou" value="2">生活と環境</br>
-            <input type="checkbox" name="kyou" value="2">都市と環境</br>
-            <input type="checkbox" name="kyou" value="2">地域環境と社会</br>
-            <input type="checkbox" name="kyou" value="2">水と環境</br>
-            <input type="checkbox" name="kyou" value="2">廃棄物と環境</br>
-            <input type="checkbox" name="kyou" value="2">植物栽培と環境テクノロジー</br>
-            <input type="checkbox" name="kyou" value="2">森林と環境</br>
-            <input type="checkbox" name="kyou" value="2">動物と環境</br>
-            <input type="checkbox" name="kyou" value="2">人の暮らしと生物環境</br></br>
+            <label><input type="checkbox" name="kyou" value="2">「環境」を考える</br></label>
+            <label><input type="checkbox" name="kyou" value="2">生活と環境</br></label>
+            <label><input type="checkbox" name="kyou" value="2">都市と環境</br></label>
+            <label><input type="checkbox" name="kyou" value="2">地域環境と社会</br></label>
+            <label><input type="checkbox" name="kyou" value="2">水と環境</br></label>
+            <label><input type="checkbox" name="kyou" value="2">廃棄物と環境</br></label>
+            <label><input type="checkbox" name="kyou" value="2">植物栽培と環境テクノロジー</br></label>
+            <label><input type="checkbox" name="kyou" value="2">森林と環境</br></label>
+            <label><input type="checkbox" name="kyou" value="2">動物と環境</br></label>
+            <label><input type="checkbox" name="kyou" value="2">人の暮らしと生物環境</br></br></label>
+            </div>
+
+            <div id="language">
             ・言語</br>
-            <input type="checkbox" name="kyou" value="1">英語総合Ⅰ</br>
-            <input type="checkbox" name="kyou" value="1">英語総合Ⅱ</br>
-            <input type="checkbox" name="kyou" value="1">英語コミュニケーションⅠ</br>
-            <input type="checkbox" name="kyou" value="1">英語コミュニケーションⅡ</br>
-            <input type="checkbox" name="kyou" value="1">英語(前期①)</br>
-            <input type="checkbox" name="kyou" value="1">英語(前期②)</br>
-            <input type="checkbox" name="kyou" value="1">英語(後期①)</br>
-            <input type="checkbox" name="kyou" value="1">英語(後期②)</br>
+            <label><input type="checkbox" name="kyou" value="1">英語総合Ⅰ</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語総合Ⅱ</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語コミュニケーションⅠ</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語コミュニケーションⅡ</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語(前期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語(前期②)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語(後期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">英語(後期②)</br></label>
 
-            <input type="checkbox" name="kyou" value="1">韓国語(前期①)</br>
-            <input type="checkbox" name="kyou" value="1">韓国語(前期②)</br>
-            <input type="checkbox" name="kyou" value="1">韓国語(後期①)</br>
-            <input type="checkbox" name="kyou" value="1">韓国語(後期②)</br>
+            <label><input type="checkbox" name="kyou" value="1">韓国語(前期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">韓国語(前期②)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">韓国語(後期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">韓国語(後期②)</br></label>
 
-            <input type="checkbox" name="kyou" value="1">中国語(前期①)</br>
-            <input type="checkbox" name="kyou" value="1">中国語(前期②)</br>
-            <input type="checkbox" name="kyou" value="1">中国語(後期①)</br>
-            <input type="checkbox" name="kyou" value="1">中国語(後期②)</br>
+            <label><input type="checkbox" name="kyou" value="1">中国語(前期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">中国語(前期②)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">中国語(後期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">中国語(後期②)</br></label>
 
-            <input type="checkbox" name="kyou" value="1">ドイツ語(前期①)</br>
-            <input type="checkbox" name="kyou" value="1">ドイツ語(前期②)</br>
-            <input type="checkbox" name="kyou" value="1">ドイツ語(後期①)</br>
-            <input type="checkbox" name="kyou" value="1">ドイツ語(前期②)</br>
+            <label><input type="checkbox" name="kyou" value="1">ドイツ語(前期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">ドイツ語(前期②)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">ドイツ語(後期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">ドイツ語(前期②)</br></label>
 
-            <input type="checkbox" name="kyou" value="1">フランス語(前期①)</br>
-            <input type="checkbox" name="kyou" value="1">フランス語(前期②)</br>
-            <input type="checkbox" name="kyou" value="1">フランス語(後期①)</br>
-            <input type="checkbox" name="kyou" value="1">フランス語(後期②)</br></br>
+            <label><input type="checkbox" name="kyou" value="1">フランス語(前期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">フランス語(前期②)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">フランス語(後期①)</br></label>
+            <label><input type="checkbox" name="kyou" value="1">フランス語(後期②)</br></br></label>
+            </div>
+
+            <div id ="another">
             ・その他</br>
-            <input type="checkbox" name="kyou" value="2">情報基礎</br>
-            <input type="checkbox" name="kyou" value="1">基礎ゼミナール</br>
-            <input type="checkbox" name="kyou" value="1">健康・スポーツA</br>
-            <input type="checkbox" name="kyou" value="1">健康・スポーツB</br>
-            <input type="checkbox" name="kyou" value="1">健康・スポーツC</br></br>
+            <label><input type="checkbox" name="kyou" value="2">情報基礎</br></label>
+            <label><input type="checkbox" name="kyou" value="1">基礎ゼミナール</br></label>
+            <label><input type="checkbox" name="kyou" value="1">健康・スポーツA</br></label>
+            <label><input type="checkbox" name="kyou" value="1">健康・スポーツB</br></label>
+            <label><input type="checkbox" name="kyou" value="1">健康・スポーツC</br></br></label>
+            
+            </div>
         </div>
         
         <div id="specialised">
             <div id="essential">
                 ・専門必修</br></br>
-                <div id="first">
+                <div id="ess_first">
                     ・1年</br>
-                    <input type="checkbox" name="senhitu" value="1">基礎数学</br>
-                    <input type="checkbox" name="senhitu" value="2">微分積分学Ⅰ</br>
-                    <input type="checkbox" name="senhitu" value="2">微分積分学Ⅱ</br>
-                    <input type="checkbox" name="senhitu" value="2">線形代数学Ⅰ</br>
-                    <input type="checkbox" name="senhitu" value="2">微分方程式</br>
-                    <input type="checkbox" name="senhitu" value="2">物理学</br>
-                    <input type="checkbox" name="senhitu" value="2">生物学</br>
-                    <input type="checkbox" name="senhitu" value="2">化学</br>
-                    <input type="checkbox" name="senhitu" value="1">プログラミング言語入門</br>
-                    <input type="checkbox" name="senhitu" value="1">創造プロジェクト</br>
-                    <input type="checkbox" name="senhitu" value="2">情報工学基礎</br>
-                    <input type="checkbox" name="senhitu" value="1">ソフトパス理工学概論</br></br>
+                    <label><input type="checkbox" name="senhitu" value="1">基礎数学</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">微分積分学Ⅰ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">微分積分学Ⅱ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">線形代数学Ⅰ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">微分方程式</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">物理学</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">生物学</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">化学</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">プログラミング言語入門</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">創造プロジェクト</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">情報工学基礎</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">ソフトパス理工学概論</br></br></label>
                 </div>
                 
-                <div id="second">
+                <div id="ess_second">
                     ・2年</br>
-                    <input type="checkbox" name="senhitu" value="2">線形代数学Ⅱ</br>
-                    <input type="checkbox" name="senhitu" value="2">ベクトル解析</br>
-                    <input type="checkbox" name="senhitu" value="2">複素解析</br>
-                    <input type="checkbox" name="senhitu" value="2">フーリエ解析</br>
-                    <input type="checkbox" name="senhitu" value="2">確率統計学</br>
-                    <input type="checkbox" name="senhitu" value="2">データ構造とアルゴリズム</br>
-                    <input type="checkbox" name="senhitu" value="2">数値計算</br>
-                    <input type="checkbox" name="senhitu" value="2">ソフトウェア構成論</br>
-                    <input type="checkbox" name="senhitu" value="2">プログラミング言語及び演習Ⅰ</br>
-                    <input type="checkbox" name="senhitu" value="2">プログラミング言語及び演習Ⅱ</br>
-                    <input type="checkbox" name="senhitu" value="1">ハードウェア実験</br></br>
+                    <label><input type="checkbox" name="senhitu" value="2">線形代数学Ⅱ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">ベクトル解析</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">複素解析</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">フーリエ解析</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">確率統計学</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">データ構造とアルゴリズム</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">数値計算</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">ソフトウェア構成論</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">プログラミング言語及び演習Ⅰ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">プログラミング言語及び演習Ⅱ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">ハードウェア実験</br></br></label>
                 </div>
 
-                <div id="third">
+                <div id="ess_third">
                     ・3年</br>
-                    <input type="checkbox" name="senhitu" value="2">ディジタル回路設計</br>
-                    <input type="checkbox" name="senhitu" value="2">コンピュータアーキテクチャ</br>
-                    <input type="checkbox" name="senhitu" value="2">コンピュータネットワーク</br>
-                    <input type="checkbox" name="senhitu" value="2">オぺレーティングシステム</br>
-                    <input type="checkbox" name="senhitu" value="1">キャリアセミナー</br>
-                    <input type="checkbox" name="senhitu" value="1">実用英語セミナー</br>
-                    <input type="checkbox" name="senhitu" value="2">情報工学特別講義</br>
-                    <input type="checkbox" name="senhitu" value="2">プログラミング言語及び演習Ⅲ</br>
-                    <input type="checkbox" name="senhitu" value="2">ソフトウェア設計及び演習</br>
-                    <input type="checkbox" name="senhitu" value="1">ネットワーク実験</br>
-                    <input type="checkbox" name="senhitu" value="1">システム創成プロジェクト</br></br>
+                    <label><input type="checkbox" name="senhitu" value="2">ディジタル回路設計</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">コンピュータアーキテクチャ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">コンピュータネットワーク</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">オぺレーティングシステム</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">キャリアセミナー</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">実用英語セミナー</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">情報工学特別講義</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">プログラミング言語及び演習Ⅲ</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">ソフトウェア設計及び演習</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">ネットワーク実験</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">システム創成プロジェクト</br></br></label>
                 </div>
 
-                <div id="forth">
+                <div id="ess_forth">
                     ・4年</br>
-                    <input type="checkbox" name="senhitu" value="2">ハードウェア設計及び演習</br>
-                    <input type="checkbox" name="senhitu" value="1">情報工学専門実験</br>
-                    <input type="checkbox" name="senhitu" value="2">卒業研究</br></br>
+                    <label><input type="checkbox" name="senhitu" value="2">ハードウェア設計及び演習</br></label>
+                    <label><input type="checkbox" name="senhitu" value="1">情報工学専門実験</br></label>
+                    <label><input type="checkbox" name="senhitu" value="2">卒業研究</br></br></label>
                 </div>
             </div>
 
             <div id="select">
                 ・専門選択</br></br>
-                <div id="first">
+                <div id="sel_first">
                     ・1年</br>
-                    <input type="checkbox" name="sensen" value="2">微分方程式</br>
-                    <input type="checkbox" name="sensen" value="2">物理学</br>
-                    <input type="checkbox" name="sensen" value="2">生物学</br>
-                    <input type="checkbox" name="sensen" value="2">化学</br>
-                    <input type="checkbox" name="sensen" value="2">電気回路論Ⅰ</br>
-                    <input type="checkbox" name="sensen" value="2">電気理論の基礎</br>
-                    <input type="checkbox" name="sensen" value="2">測量学</br></br>
+                    <label><input type="checkbox" name="sensen" value="2">微分方程式</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">物理学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">生物学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">化学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">電気回路論Ⅰ</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">電気理論の基礎</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">測量学</br></br></label>
                 </div>
 
-                <div id="second">
+                <div id="sel_second">
                     ・2年</br>
-                    <input type="checkbox" name="sensen" value="2">線形代数学Ⅱ</br>
-                    <input type="checkbox" name="sensen" value="2">ベクトル解析</br>
-                    <input type="checkbox" name="sensen" value="2">複素解析</br>
-                    <input type="checkbox" name="sensen" value="2">フーリエ解析</br>
-                    <input type="checkbox" name="sensen" value="2">集積回路</br>
-                    <input type="checkbox" name="sensen" value="2">データ解析</br>
-                    <input type="checkbox" name="sensen" value="2">ディジタル通信</br>
-                    <input type="checkbox" name="sensen" value="2">アナログ電子回路</br>
-                    <input type="checkbox" name="sensen" value="2">離散数学</br>
-                    <input type="checkbox" name="sensen" value="2">論理回路</br>
-                    <input type="checkbox" name="sensen" value="2">材料力学Ⅰ</br>
-                    <input type="checkbox" name="sensen" value="2">機械力学</br>
-                    <input type="checkbox" name="sensen" value="2">機械設計学</br>
-                    <input type="checkbox" name="sensen" value="2">構造力学Ⅰ</br>
-                    <input type="checkbox" name="sensen" value="2">環境工学</br></br>
+                    <label><input type="checkbox" name="sensen" value="2">線形代数学Ⅱ</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">ベクトル解析</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">複素解析</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">フーリエ解析</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">集積回路</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">データ解析</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">ディジタル通信</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">アナログ電子回路</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">離散数学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">論理回路</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">材料力学Ⅰ</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">機械力学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">機械設計学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">構造力学Ⅰ</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">環境工学</br></br></label>
                 </div>
 
-                <div id="third">
+                <div id="sel_third">
                     ・3年</br>
-                    <input type="checkbox" name="sensen" value="2">形式言語とオートマトン</br>
-                    <input type="checkbox" name="sensen" value="2">情報理論</br>
-                    <input type="checkbox" name="sensen" value="2">コンパイラ</br>
-                    <input type="checkbox" name="sensen" value="2">数理計画法</br>
-                    <input type="checkbox" name="sensen" value="2">知的財産権概論</br>
-                    <input type="checkbox" name="sensen" value="2">特許法特講</br>
-                    <input type="checkbox" name="sensen" value="2">社会体験学習</br>
-                    <input type="checkbox" name="sensen" value="2">国際研修</br></br>
+                    <label><input type="checkbox" name="sensen" value="2">形式言語とオートマトン</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">情報理論</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">コンパイラ</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">数理計画法</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">知的財産権概論</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">特許法特講</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">社会体験学習</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">国際研修</br></br></label>
                 </div>
 
-                <div id="forth">
+                <div id="sel_forth">
                     ・4年</br>
-                    <input type="checkbox" name="sensen" value="2">データベース</br>
-                    <input type="checkbox" name="sensen" value="2">原子力工学</br>
-                    <input type="checkbox" name="sensen" value="2">技術者倫理</br>
-                    <input type="checkbox" name="sensen" value="2">工業経営管理論</br></br>
+                    <label><input type="checkbox" name="sensen" value="2">データベース</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">原子力工学</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">技術者倫理</br></label>
+                    <label><input type="checkbox" name="sensen" value="2">工業経営管理論</br></br></label>
                 </div>
             </div>
         </div>
