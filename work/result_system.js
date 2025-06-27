@@ -25,6 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+
   // const general = parseInt(localStorage.getItem('general_sub_sum')) || 0;
   // const required = parseInt(localStorage.getItem('required_sub_sum')) || 0;
   // const select = parseInt(localStorage.getItem('select_sub_sum')) || 0;

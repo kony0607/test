@@ -1,4 +1,4 @@
-input[type="radio"]{
+input[type="radio"] {
     transform: scale(1.5);
     margin: 20px;
 }
@@ -30,19 +30,23 @@ input[type="radio"]{
     background-color: #f2f2f2;
 }
 
-/* 表の中央配置 */
+/* 表の中央配置用 */
 .centered {
-  display: flex;
-  justify-content: center; /* 横中央 */
-  align-items: center;     /* 縦中央 */
-  height: 100vh;           /* ビューポートの高さ */
-  width: 100vw;            /* 横幅も100% */
-  box-sizing: border-box;  /* 余白も含める */
+    display: flex;
+    justify-content: center;   /* 横中央 */
+    align-items: flex-start;   /* 縦方向は上寄せ */
+    min-height: 200px;         /* 必要なら高さの最低限を指定 */
+    box-sizing: border-box;
+    padding: 20px;
 }
 
+
+.table-wrapper {
+    width: 100%;
+    max-width: 600px;
+}
 
 /* 非表示にする */
 .hidden {
     display: none;
 }
-
