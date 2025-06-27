@@ -1,0 +1,36 @@
+.login-container {
+    max-width: 400px;/* 全体の大きさ */
+    margin: 0 auto;
+    padding: 20px;/*横幅*/
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-group {
+    margin-bottom: 15px;/*隙間*/
+  }
+  
+  label {
+    display: grid;
+    font-weight: 900;/*フォントの太さ*/
+    margin-bottom: 5px;/*テキストとラベルの距離*/
+  }
+  
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;/*入力バーの横幅*/
+    padding: 5px;/*入力バーの縦幅*/
+    border: 1px solid #ccc;
+    border-radius: 3px;
+  }
+  
+  button[type="submit"] {
+    width: 100%;/*ログインボタンの横幅*/
+    padding: 10px;/*縦幅*/
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 3px;/*ボタンの角張*/
+    cursor: pointer;/*ボタン上に来たときのマウスの形*/
+  }
