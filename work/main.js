@@ -413,21 +413,22 @@ document.addEventListener('DOMContentLoaded', () => {
  const searchBox = document.getElementById('search-box');
 
  if (searchBox) {
- searchBox.addEventListener('input', () => {
- const keyword = searchBox.value.toLowerCase().trim();
+  searchBox.addEventListener('input', () => {
+  const keyword = searchBox.value.toLowerCase().trim();
 
- // すべての講義ラベルを取得
- const labels = document.querySelectorAll('label');
+  // 検索対象を講義ラベルのみに限定
+  const labels = document.querySelectorAll('.lecture-label');
 
- labels.forEach(label => {
- const text = label.textContent.toLowerCase();
- if (text.includes(keyword)) {
- label.style.display = 'block';
- } else {
- label.style.display = 'none';
- }
- });
- });
+  labels.forEach(label => {
+    const text = label.textContent.toLowerCase();
+    if (text.includes(keyword)) {
+      label.style.display = 'block';
+    } else {
+      label.style.display = 'none';
+    }
+  });
+});
+
  }
 });
 
