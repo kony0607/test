@@ -41,7 +41,7 @@ const Login = document.getElementById('logindesu')
 Login.addEventListener('click', () => { //クリックされたら
   console.log('login')
   const value = "?/";
-  location.href = 'main.html'+ value;
+  location.href = 'main.html'+'explain.html'+ value;
 })
 
 
