@@ -42,3 +42,6 @@ Login.addEventListener('click', () => {
   console.log('login')
   location.href = 'main.html';
 })
+
+const value = "?/";
+location.href = "main.html" + value;

@@ -9,7 +9,7 @@
   <body>
    <!-- 新規登録画面 -->
   <h2>新規登録</h2>
-  <form>
+  <form action="main.html">
     <div class="form-group">
       <label for="username">ユーザー名</label>
       <input type="text" id="username" name="username" required>
@@ -23,16 +23,15 @@
       <label for="gakuseki">コース</label>
       <select name="prefecture">
         <option value="">選択してください</option>
-        <option value="知能メディア情報">知能メディア情報</option>
-        <option value="電気電子情報通信">電気電子情報通信</option>
-        <option value="機械知能航空">機械知能航空</option>
-        <option value="下記省略">下記省略</option>
+        <option value="6">知能メディア情報</option>
+        <option value="5">電気電子情報通信</option>
+        <option value="4">機械知能航空</option>
         </select>
     </div>
-    </form>
+    <!-- <button type="submit" onclick = "Showscreen('main-screen')" id = logindesu>ログイン</button> -->
     <button type="submit">ログイン</button>
-  </form>
-   </div>
+    </form>
+    </div>
 
 <script src="login.js"></script>
 </body>
