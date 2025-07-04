@@ -38,10 +38,10 @@ function showScreen(screenId) {
 }
 
 const Login = document.getElementById('logindesu')
-Login.addEventListener('click', () => {
+Login.addEventListener('click', () => { //クリックされたら
   console.log('login')
-  location.href = 'main.html';
+  const value = "?/";
+  location.href = 'main.html'+ value;
 })
 
-const value = "?/";
-location.href = "main.html" + value;
+
