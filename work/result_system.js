@@ -3,9 +3,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const query = location.search 
   var value = query.split('/');
 
-  const general = value[1]
-  const required = value[2]
-  const select = value[3]
+  const course = parseInt(value[1], 10) || 0;
+  const general = parseInt(value[2], 10) || 0;
+  const required = parseInt(value[3], 10) || 0;
+  const select = parseInt(value[4], 10) || 0;
 
 
   const radios = document.querySelectorAll('input[name="mode_change"]');
@@ -30,13 +31,23 @@ document.addEventListener("DOMContentLoaded", () => {
   // const required = parseInt(localStorage.getItem('required_sub_sum')) || 0;
   // const select = parseInt(localStorage.getItem('select_sub_sum')) || 0;
 
-  const GENERAL_MAX = 31;
-  const GRADUATION_REQUIRED_MAX = 66;
-  const GRADUATION_SELECT_MAX = 30;
-  const LABO_REQUIRED_MAX = 49;
-  const LABO_SELECT_MAX = 16;
-  const GRADUATION_SUM_MAX = 127;
-  const LABO_SUM_MAX = 96;
+  let GENERAL_MAX = 0;
+  let GRADUATION_REQUIRED_MAX = 0;
+  let GRADUATION_SELECT_MAX = 0;
+  let LABO_REQUIRED_MAX = 0;
+  let LABO_SELECT_MAX = 0;
+  let GRADUATION_SUM_MAX = 0;
+  let LABO_SUM_MAX = 0;
+
+  if(course == 6){
+   GENERAL_MAX = 31;
+   GRADUATION_REQUIRED_MAX = 66;
+   GRADUATION_SELECT_MAX = 30;
+   LABO_REQUIRED_MAX = 49;
+   LABO_SELECT_MAX = 16;
+   GRADUATION_SUM_MAX = 127;
+   LABO_SUM_MAX = 96;
+  }
 
   var sum = Number(general) + Number(required) + Number(select);
 

@@ -1,17 +1,3 @@
-// var showPasswordButton = document.getElementById("showPasswordButton");
-// showPasswordButton.addEventListener("click", togglePasswordVisibility);
-
-// function togglePasswordVisibility() {
-//   var passwordInput = document.getElementById("passwordInput");
-//   if (passwordInput.type === "password") {
-//     passwordInput.type = "text";
-//     showPasswordButton.textContent = "非表示";
-//   } else {
-//     passwordInput.type = "password";
-//     showPasswordButton.textContent = "表示";
-//   }
-// }
-
 document.addEventListener('DOMContentLoaded', function(event) {
 
   const targetElement = document.getElementById('passwordInput');
@@ -28,6 +14,7 @@ document.addEventListener('DOMContentLoaded', function(event) {
 }, false);
 
 
+<<<<<<< HEAD
 // 指定された画面のみ表示、他を非表示にする
 function showScreen(screenId) {
   const screens = document.querySelectorAll('.screen');
@@ -43,5 +30,13 @@ Login.addEventListener('click', () => { //クリックされたら
   const value = "?/";
   location.href = 'main.html'+ value;
 })
+=======
+const loginButton = document.getElementById('logindesu');
+loginButton.addEventListener('click', () => {
+  const courseSelect = document.getElementById('tinou-select');
+  const courseValue = courseSelect ? courseSelect.value : '0';
+>>>>>>> origin/master
 
+  location.href = `main.html?course=${courseValue}`;
+});
 
