@@ -14,28 +14,10 @@ document.addEventListener('DOMContentLoaded', function(event) {
 }, false);
 
 
-<<<<<<< HEAD
-// 指定された画面のみ表示、他を非表示にする
-function showScreen(screenId) {
-  const screens = document.querySelectorAll('.screen');
-  screens.forEach(screen => screen.style.display = 'none');
-
-  const target = document.getElementById(screenId);
-  if (target) target.style.display = 'block';
-}
-
-const Login = document.getElementById('logindesu')
-Login.addEventListener('click', () => { //クリックされたら
-  console.log('login')
-  const value = "?/";
-  location.href = 'main.html'+ value;
-})
-=======
 const loginButton = document.getElementById('logindesu');
 loginButton.addEventListener('click', () => {
-  const courseSelect = document.getElementById('tinou-select');
-  const courseValue = courseSelect ? courseSelect.value : '0';
->>>>>>> origin/master
+   const selectElement = document.getElementById('tinou-select'); // <select> の ID を指定
+   const selectedValue = selectElement.value || '0'; // 選ばれていないときは '0'
 
   location.href = `main.html?course=${courseValue}`;
 });
