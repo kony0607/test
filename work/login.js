@@ -17,8 +17,11 @@ document.addEventListener('DOMContentLoaded', function(event) {
 const loginButton = document.getElementById('logindesu');
 loginButton.addEventListener('click', () => {
    const selectElement = document.getElementById('tinou-select'); // <select> の ID を指定
-   const selectedValue = selectElement.value || '0'; // 選ばれていないときは '0'
+   const selectedValue = selectElement.value|| '0'; // 選ばれていないときは '0'
 
-  location.href = `main.html?course=${courseValue}`;
+     console.log(selectedValue);
+  // location.href = `main.html?course=${courseValue}`;
+   location.href = "main.html" + selectedValue;
+
 });
 

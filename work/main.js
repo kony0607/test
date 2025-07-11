@@ -384,8 +384,10 @@ document.addEventListener("DOMContentLoaded", () => {
  updateDisplay();
 
  nextButton.addEventListener("click", () => {
-const courseSelect = document.getElementById("tinou-select");
-const courseValue = courseSelect ? courseSelect.value : "0";
+// const courseSelect = document.getElementById("a-select");
+// const courseValue = courseSelect ? courseSelect.value : "0";
+
+ const courseValue=location.search;
 
  let general_sub_sum = 0;
  let required_sub_sum = 0;
