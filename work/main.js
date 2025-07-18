@@ -1,4 +1,15 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const courseValue = params.get('course') || '0';
+  const general_sub_sum = params.get('general') || '0';
+  const required_sub_sum = params.get('required') || '0';
+  const select_sub_sum = params.get('select') || '0';
+
+  console.log('受け取ったコース:', courseValue);
+  console.log('一般単位合計:', general_sub_sum);
+  console.log('必修単位合計:', required_sub_sum);
+  console.log('選択単位合計:', select_sub_sum);
+
  const nextButton = document.getElementById("next");
 
  const chkSenmon = document.getElementById("chk-senmon");
@@ -387,7 +398,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // const courseSelect = document.getElementById("a-select");
 // const courseValue = courseSelect ? courseSelect.value : "0";
 
- const courseValue=location.search//情報の読み込み
+ //const courseValue=location.search//情報の読み込み
 
  let general_sub_sum = 0;
  let required_sub_sum = 0;
@@ -409,8 +420,13 @@ document.addEventListener("DOMContentLoaded", () => {
  select_sub_sum += parseInt(item.value) || 0;
  });
 
- const query = "?/" + courseValue + "/" + general_sub_sum + "/" + required_sub_sum + "/" + select_sub_sum;
- location.href = "explain.html" + query;
+ // 代わりに初めに取得したcourseValueを使う
+  const params = new URLSearchParams(window.location.search);
+  const courseValueFromURL = params.get('course') || '0';
+
+  const query = `course=${encodeURIComponent(courseValueFromURL)}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
+
+  location.href = `explain.html?${query}`;
  });
 });
 
@@ -492,10 +508,3 @@ document.addEventListener("DOMContentLoaded", function () {
  alert("合計単位数: " + total + " 単位");
  });
 });
-
-
-
-
- 
-
-
