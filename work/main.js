@@ -387,7 +387,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // const courseSelect = document.getElementById("a-select");
 // const courseValue = courseSelect ? courseSelect.value : "0";
 
- const courseValue=location.search;
+ const courseValue=location.search//情報の読み込み
 
  let general_sub_sum = 0;
  let required_sub_sum = 0;
