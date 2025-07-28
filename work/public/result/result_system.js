@@ -1,13 +1,14 @@
 document.addEventListener("DOMContentLoaded", () => {
   //クエリパラメータを取得
-  const query = location.search 
-  var value = query.split('/');
+  const params = new URLSearchParams(window.location.search);
 
-  const course = parseInt(value[1], 10) || 0;
-  const general = parseInt(value[2], 10) || 0;
-  const required = parseInt(value[3], 10) || 0;
-  const select = parseInt(value[4], 10) || 0;
+  const course = parseInt(params.get('course'), 10) || 0;
+  // const course = params.get('course');
+  const general = parseInt(params.get('general'), 10) || 0;
+  const required = parseInt(params.get('required'), 10) || 0;
+  const select = parseInt(params.get('select'), 10) || 0;
 
+  console.log("受け取ったコース:", course);
 
   const radios = document.querySelectorAll('input[name="mode_change"]');
   const graduationTable = document.getElementById('graduation-table');
@@ -39,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let GRADUATION_SUM_MAX = 0;
   let LABO_SUM_MAX = 0;
 
-  if(course == 6){
+  if(course === 6){
    GENERAL_MAX = 31;
    GRADUATION_REQUIRED_MAX = 66;
    GRADUATION_SELECT_MAX = 30;
