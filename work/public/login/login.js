@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', function(event) {
 
-  const targetElement = document.getElementById('passwordInput');
+  const targetElement = document.getElementById('password');
   const triggerElement = document.getElementById('inputCheckbox');
 
   triggerElement.addEventListener('change', function(event) {

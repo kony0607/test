@@ -1,6 +1,6 @@
 const express = require('express');
 const mysql = require('mysql2');
-// const session = require('express-session');
+//const session = require('express-session');
 const bodyParser = require('body-parser');
 const port = 8000;
 
@@ -16,7 +16,6 @@ app.use(bodyParser.json());
 
 app.get('/',(req, res) => {
   res.sendFile(__dirname + '/public/login/login.html')
-
 });
 
 //mysqlインスタンス生成
@@ -43,9 +42,9 @@ app.listen(port, () => {
 
 //ログイン制御
 app.post('/login', (req, res) => {
-  const { name, pass } = req.body;
+  const { username, password } = req.body;
 
-  pool.query('SELECT * FROM test WHERE name = ? AND password = ?', [name, pass], (error, results) => {
+  pool.query('SELECT * FROM users WHERE username = ? AND password = ?', [username, password], (error, results) => {
     if(error){
       console.error('quary error' + error.stack)
       res.status(500).send('データベースのクエリエラーが発生しました。');
@@ -53,7 +52,7 @@ app.post('/login', (req, res) => {
 
     if(results.length > 0){
       console.log('login success')
-      res.sendFile(__dirname + 'main.html')
+      res.sendFile(__dirname + '/public/main/main.html')
     } else {
       console.error('error')
       res.sendFile(__dirname + '/public/login/login.html')
@@ -61,16 +60,15 @@ app.post('/login', (req, res) => {
   });
 
   console.log("Form data received:", req.body);
-  res.send("Data received");
-
 });
 
 //新規登録
 app.post('/signup', (req, res) => {
-  const { name, pass, course } = req.body;
+  const { username, password, course } = req.body;
+  // const q = `INSERT INTO users (username, password, course_id) VALUES (?, ?, ?)`;
 
-  //アカウント重複確認
-  pool.query('SELECT * FROM test WHERE name = ? AND password = ?', [name, pass], (error, results) => {
+  // アカウント重複確認
+  pool.query('SELECT * FROM test WHERE username = ? AND password = ?', [username, password], (error, results) => {
     if(error){
       console.error('quary error' + error.stack)
       res.status(500).send('データベースのクエリエラーが発生しました。');
@@ -85,20 +83,20 @@ app.post('/signup', (req, res) => {
     }
   });
 
-  // pool.query('INSERT INTO test VALUES (name = ?, password = ?, course = ?)', [name, pass, course], (error, results) => {
-  //   if(error){
-  //     console.error('quary error' + error.stack)
-  //     res.status(500).send('データベースのクエリエラーが発生しました。');
-  //   }
+  pool.query('INSERT INTO users (username, password, course_id) VALUES (?, ?, ?)' , [username, password, course], (error, results) => {
+    if(error){
+      console.error('quary error' + error.stack)
+      res.status(500).send('データベースのクエリエラーが発生しました。');
+    }
 
-  //   if(results > 0){
-  //     console.log('login success')
-  //     res.sendFile(__dirname + 'main.html')
-  //   } else {
-  //     console.error('error')
-  //     res.sendFile(__dirname + '/public/sginup/login.html')
-  //   }
-  // });
+    if(results > 0){
+      console.log('login success')
+      res.sendFile(__dirname + 'main.html')
+    } else {
+      console.error('error')
+      res.sendFile(__dirname + '/public/sginup/login.html')
+    }
+  });
 
   console.log("Form data received:", req.body);
   res.send("Data received");
