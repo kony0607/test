@@ -1,5 +1,5 @@
-   <link href="login.css" rel="stylesheet" />
 <!DOCTYPE html>
+<link href="public/login/login.css" rel="stylesheet" />
 <html lang="ja">
 <head>
   <meta charset="utf-8">
@@ -9,14 +9,14 @@
   <body>
    <!-- 新規登録画面 -->
   <h2>新規登録</h2>
-  <form action="main.html">
+    <form action="/sginup" method="Post">
     <div class="form-group">
       <label for="username">ユーザー名</label>
       <input type="text" id="username" name="username" required>
     </div>
     <div class="form-group">
       <label for="password">４桁パスワード</label>
-      <input type="password" pattern="^[a-zA-Z0-9]+$" maxlength="4" id="passwordInput" name="password" required>
+      <input type="password" pattern="^[a-zA-Z0-9]+$" maxlength="4" id="password" name="password" required>
       <label for="inputCheckbox"><input id="inputCheckbox" type="checkbox"> パスワードを表示する</label>      
     </div>
     <div class="form-group">
@@ -28,10 +28,10 @@
       <option value="4">機械知能航空</option>
     </select>
     </div>
-    <button type="submit" id = logindesu>ログイン</button>
+    <button type="submit" id = login>ログイン</button>
   </form>
   </div>
 
-  <script src="login.js"></script>
+  <script src="public/login/login.js"></script>
   </body>
 </html>

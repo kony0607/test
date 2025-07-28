@@ -53,12 +53,52 @@ app.post('/login', (req, res) => {
 
     if(results.length > 0){
       console.log('login success')
-      // res.sendFile(__dirname + 'main.html')
+      res.sendFile(__dirname + 'main.html')
     } else {
       console.error('error')
       res.sendFile(__dirname + '/public/login/login.html')
     }
   });
+
+  console.log("Form data received:", req.body);
+  res.send("Data received");
+
+});
+
+//新規登録
+app.post('/signup', (req, res) => {
+  const { name, pass, course } = req.body;
+
+  //アカウント重複確認
+  pool.query('SELECT * FROM test WHERE name = ? AND password = ?', [name, pass], (error, results) => {
+    if(error){
+      console.error('quary error' + error.stack)
+      res.status(500).send('データベースのクエリエラーが発生しました。');
+    }
+
+    if(results.length > 0){
+      console.log('login success?')
+      res.sendFile(__dirname + '/public/signup/sinki.html')
+    } else {
+      console.error('error')
+      res.sendFile(__dirname + '/public/signup/sinki.html')
+    }
+  });
+
+  // pool.query('INSERT INTO test VALUES (name = ?, password = ?, course = ?)', [name, pass, course], (error, results) => {
+  //   if(error){
+  //     console.error('quary error' + error.stack)
+  //     res.status(500).send('データベースのクエリエラーが発生しました。');
+  //   }
+
+  //   if(results > 0){
+  //     console.log('login success')
+  //     res.sendFile(__dirname + 'main.html')
+  //   } else {
+  //     console.error('error')
+  //     res.sendFile(__dirname + '/public/sginup/login.html')
+  //   }
+  // });
 
   console.log("Form data received:", req.body);
   res.send("Data received");
