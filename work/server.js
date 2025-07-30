@@ -44,12 +44,9 @@ app.get('/',(req, res) => {
 app.post('/login', (req, res) => {
   const { username, password } = req.body;
 
-  var course;
+  const login = async() => {
 
-  const main = async() => {
     try {
-      // const results = await pool.query('SELECT * FROM users WHERE username = ? AND password = ?', [username, password]);
-
       const [rows] = await pool.query('SELECT * FROM users WHERE username = ? AND password = ?', [username, password]);
 
       if (rows.length > 0) {
@@ -82,79 +79,74 @@ app.post('/login', (req, res) => {
               res.redirect(`/main/kagaku.html?course=${course_id}`);
               break;
             default:
-              res.redirect('/login');  // 想定外のときはログイン画面へ
+              res.sendFile(__dirname + '/public/login/login.html');  // 想定外のときはログイン画面へ
           }
-
       } else {
-
       }
-
     } catch (err) {
       console.error(err)
+      res.status(500).send('データベースのクエリエラーが発生しました。');
+    } finally {
+      pool.releaseConnection
     }
   }
 
-  main();
+  login();
 });
-
-  // pool.query('SELECT * FROM users WHERE username = ? AND password = ?', [username, password], (error, results) => {
-
-  //   if(error){
-  //     console.error('quary error' + error.stack)
-  //     res.status(500).send('データベースのクエリエラーが発生しました。');
-  //   } else if(results.length > 0){
-
-  //     pool.query('SELECT course_id FROM users WHERE username = ? AND password = ?', [username, password], (error, results) => {
-  //       if(error){
-  //         console.error('quary error' + error.stack)
-  //         res.status(500).send('データベースのクエリエラーが発生しました?。');
-  //       } else if(results.length > 0){
-  //         console.log('login success?')
-
-  //         var couse = results[0].couse_id
-
-  //         console.log(`${couse}`)
-
-  //   } else {
-  //     console.error('error')
-  //     res.sendFile(__dirname + '/public/login/login.html')
-  //   }
-  // });
-
-  // console.log("Form data received:", req.body);
-// });
 
 //新規登録
 app.post('/signup', (req, res) => {
   const { username, password, course } = req.body;
 
   // アカウント重複確認
-  pool.query('SELECT * FROM test WHERE username = ? AND password = ?', [username, password], (error, results) => {
-    if(error){
-      console.error('quary error' + error.stack)
-      res.status(500).send('データベースのクエリエラーが発生しました。');
-    } else if(results.length > 0){
-      console.log('login success?')
-      res.sendFile(__dirname + '/public/signup/sinki.html')
-    } else {
-      console.error('error')
-      res.sendFile(__dirname + '/public/signup/sinki.html')
-      return
-    }
-  });
+  const register = async() => {
+    try {
+      const [exists] = await pool.query('SELECT * FROM test WHERE username = ?', [username]);
+      if (exists.length > 0) {
+        throw new Error('ユーザー名は既に使われています');
+      } 
 
-  pool.query('INSERT INTO users (username, password, course_id) VALUES (?, ?, ?)' , [username, password, course], (error, results) => {
-    if(error){
-      console.error('quary error' + error.stack)
-      res.status(500).send('データベースのクエリエラーが発生しました。');
-    } else if(results > 0){
-      console.log('login success')
-      res.sendFile(__dirname + '/main/main.html')
-    } else {
-      console.error('error')
-      res.sendFile(__dirname + '/public/sginup/login.html')
-    }
-  });
+      (await pool).query('INSERT INTO users (username, password, course_id) VALUES (?, ?, ?)' , [username, password, course]);
+      console.log("Form data received:", req.body);
 
-  console.log("Form data received:", req.body);
+      var course_id = course;
+      console.log(course_id)
+
+          switch (course_id) {
+              case 1:
+                res.redirect(`/main/seimei.html?course=${course_id}`);
+                break;
+              case 2:
+                res.redirect(`/main/suubutu.html?course=${course_id}`);
+                break;
+              case 3:
+                res.redirect(`/main/mate.html?course=${course_id}`);
+                break;
+              case 4:
+                res.redirect(`/main/kikai.html?course=${course_id}`);
+                break;
+              case 5:
+                res.redirect(`/main/denden.html?course=${course_id}`);
+                break;
+              case 6:
+                res.redirect(`/main/main.html?course=${course_id}`);
+                break;
+              case 7:
+                res.redirect(`/main/syakan.html?course=${course_id}`);
+                break;
+              case 8:
+                res.redirect(`/main/kagaku.html?course=${course_id}`);
+                break;
+              default:
+                res.redirect('/login');  // 想定外のときはログイン画面へ
+            }
+      
+    } catch (error){
+      return res.status(500).send('データベースのクエリエラーが発生しました。');
+    } finally {
+      pool.releaseConnection
+    }
+  }
+
+  register();
 });
