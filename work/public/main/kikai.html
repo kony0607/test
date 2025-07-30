@@ -1,4 +1,28 @@
-<div id="main-content">
+<!DOCTYPE html>
+<html>
+ <head>
+ <meta charset="utf-8"/>
+ <title>main</title>
+ <link rel="stylesheet" href="/main/main.css">
+</head>
+<body>
+    <header>
+        </br></br>
+        <label><input type="checkbox" name="syurui" value="senmon" id="chk-senmon">専門</br></label>
+        <label><input type="checkbox" name="syurui" value="kyoyou" id="chk-kyoyou">教養</br></br></label>
+
+
+        <label><input type="checkbox" name="takuhitu" value="hisyu" id="chk-hisyu">必修</br></label>
+        <label><input type="checkbox" name="takuhitu" value="sentaku" id="chk-sentaku">選択</br></br></label>
+
+        <label><input type="checkbox" name="gakunen" value="1" id="chk-one">１年</br></label>
+        <label><input type="checkbox" name="gakunen" value="2" id="chk-two">２年</br></label>
+        <label><input type="checkbox" name="gakunen" value="3" id="chk-three">３年</br></label>
+        <label><input type="checkbox" name="gakunen" value="4" id="chk-four">４年</br></br></br></label>
+
+ </header>
+
+ <div id="main-content">
 <input type="text" id="search-box" placeholder="講義名で検索" style="width: 300px; padding: 5px; margin-bottom: 15px;"></br>
  講義名</br></br>
  <div id="lecture-list">
@@ -242,11 +266,12 @@
                 </div>
             </div>
         </div>
+ </div>
 
-        <!-- 「決定」ボタン -->
-        <button type="button" id="next">決定</button>
-    </div>
-    <script src="main.js"></script>
+ <!-- 「決定」ボタン -->
+ <button type="button" id="next">決定</button>
+ </div>
+ <script src="/main/main.js"></script>
 
 </body>
 </html>
