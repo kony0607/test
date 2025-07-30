@@ -433,9 +433,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 代わりに初めに取得したcourseValueを使う
     const params = new URLSearchParams(window.location.search);
-    const courseValueFromURL = params.get('course') || '0';
 
-    const query = `course=${encodeURIComponent(courseValueFromURL)}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
+    // const course_value = params.get('course') || '0';
+
+    const query = `course=${nextButton.value}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
+
 
     location.href = `/result/explain.html?${query}`;
   });
@@ -499,7 +501,9 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
+});
 
+<<<<<<< HEAD
   // 「決定」ボタンの処理（単位合計）
 //   document.getElementById("next").addEventListener("click", function () {
 //   let total = 0;
@@ -519,3 +523,5 @@ document.addEventListener("DOMContentLoaded", function () {
 //   // alert("合計単位数: " + total + " 単位");
 //   });
 });
+=======
+>>>>>>> refs/remotes/origin/master

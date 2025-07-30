@@ -13,9 +13,13 @@
   "dependencies": {
     "express": "^5.1.0",
 <<<<<<< HEAD
+<<<<<<< HEAD
     // "mysql2": "^3.14.2"
 =======
     // "mysql2": "^3.14.3"
+>>>>>>> refs/remotes/origin/master
+=======
+    "mysql2": "^3.14.3"
 >>>>>>> refs/remotes/origin/master
   }
 }
