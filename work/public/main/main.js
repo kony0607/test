@@ -395,19 +395,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
     ////////////////////////////////////////////////////////////////////////////////
 
-    let total = 0;
-    const counted = new Set();
+    // let total = 0;
+    // const counted = new Set();
 
-    for (let label in checkboxMap) {
-      const group = checkboxMap[label];
-      if (group.some(cb => cb.checked)) {
-        if (!counted.has(label)) {
-          counted.add(label);
-          const unit = parseInt(group[0].value, 10);
-          total += isNaN(unit) ? 0 : unit;
-        }
-      }
-    }
+    // for (let label in checkboxMap) {
+    //   const group = checkboxMap[label];
+    //   if (group.some(cb => cb.checked)) {
+    //     if (!counted.has(label)) {
+    //       counted.add(label);
+    //       const unit = parseInt(group[0].value, 10);
+    //       total += isNaN(unit) ? 0 : unit;
+    //     }
+    //   }
+    // }
 
     ////////////////////////////////////////////////////////////////////////////////
 
@@ -503,25 +503,3 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-<<<<<<< HEAD
-  // 「決定」ボタンの処理（単位合計）
-//   document.getElementById("next").addEventListener("click", function () {
-//   let total = 0;
-//   const counted = new Set();
-
-//   for (let label in checkboxMap) {
-//     const group = checkboxMap[label];
-//     if (group.some(cb => cb.checked)) {
-//       if (!counted.has(label)) {
-//         counted.add(label);
-//         const unit = parseInt(group[0].value, 10);
-//         total += isNaN(unit) ? 0 : unit;
-//       }
-//     }
-//   }
-
-//   // alert("合計単位数: " + total + " 単位");
-//   });
-});
-=======
->>>>>>> refs/remotes/origin/master
