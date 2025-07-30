@@ -58,39 +58,31 @@ app.post('/login', (req, res) => {
 
          switch (course_id) {
             case 1:
-              res.sendFile(__dirname + '/public/main/seimei.html')
-              break
-
+              res.redirect(`/main/seimei.html?course=${course_id}`);
+              break;
             case 2:
-              res.sendFile(__dirname + '/public/main/suubutu.html')
-              break
-
+              res.redirect(`/main/suubutu.html?course=${course_id}`);
+              break;
             case 3:
-              res.sendFile(__dirname + '/public/main/mate.html')
-              break
-            
+              res.redirect(`/main/mate.html?course=${course_id}`);
+              break;
             case 4:
-              res.sendFile(__dirname + '/public/main/kikai.html')
-              break
-            
+              res.redirect(`/main/kikai.html?course=${course_id}`);
+              break;
             case 5:
-              res.sendFile(__dirname + '/public/main/denden.html')
-              break
-
+              res.redirect(`/main/denden.html?course=${course_id}`);
+              break;
             case 6:
-              res.sendFile(__dirname + '/public/main/main.html')
-              break
-            
+              res.redirect(`/main/main.html?course=${course_id}`);
+              break;
             case 7:
-              res.sendFile(__dirname + '/public/main/syakan.html')
-              break
-
+              res.redirect(`/main/syakan.html?course=${course_id}`);
+              break;
             case 8:
-              res.sendFile(__dirname + '/public/main/kagaku.html')
-              break
-
+              res.redirect(`/main/kagaku.html?course=${course_id}`);
+              break;
             default:
-              break
+              res.redirect('/login');  // 想定外のときはログイン画面へ
           }
 
       } else {
