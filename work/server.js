@@ -103,25 +103,6 @@ app.post('/login', (req, res) => {
 
   //         console.log(`${couse}`)
 
-      //     switch (couse_id) {
-      //       case 4:
-      //         res.sendFile(__dirname + '/public/main1/main.html')
-      //         break
-            
-      //       case 5:
-      //         res.sendFile(__dirname + '/public/main2/main.html')
-      //         break
-
-      //       case 6:
-      //         res.sendFile(__dirname + '/public/main/main.html')
-      //         break
-
-      //       default:
-      //         break
-      //     }
-      //   }
-      // });
-
   //   } else {
   //     console.error('error')
   //     res.sendFile(__dirname + '/public/login/login.html')
