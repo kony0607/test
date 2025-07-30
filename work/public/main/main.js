@@ -426,7 +426,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const query = `course=${encodeURIComponent(courseValueFromURL)}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
 
-  location.href = `explain.html?${query}`;
+  location.href = `/result/explain.html?${query}`;
  });
 });
 
