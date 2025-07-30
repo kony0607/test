@@ -40,14 +40,70 @@ document.addEventListener("DOMContentLoaded", () => {
   let GRADUATION_SUM_MAX = 0;
   let LABO_SUM_MAX = 0;
 
-  if(course === 6){
-   GENERAL_MAX = 31;
-   GRADUATION_REQUIRED_MAX = 66;
-   GRADUATION_SELECT_MAX = 30;
-   LABO_REQUIRED_MAX = 49;
-   LABO_SELECT_MAX = 16;
-   GRADUATION_SUM_MAX = 127;
-   LABO_SUM_MAX = 96;
+  if(course === 8){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 67;
+    GRADUATION_SELECT_MAX = 29;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 7){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 64;
+    GRADUATION_SELECT_MAX = 32;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 6){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 66;
+    GRADUATION_SELECT_MAX = 30;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 5){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 65;
+    GRADUATION_SELECT_MAX = 31;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 4){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 67;
+    GRADUATION_SELECT_MAX = 29;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 3){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 62;
+    GRADUATION_SELECT_MAX = 34;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 2){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 60;
+    GRADUATION_SELECT_MAX = 36;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
+  } else if(course === 1){
+    GENERAL_MAX = 31;
+    GRADUATION_REQUIRED_MAX = 64;
+    GRADUATION_SELECT_MAX = 32;
+    LABO_REQUIRED_MAX = 49;
+    LABO_SELECT_MAX = 16;
+    GRADUATION_SUM_MAX = 127;
+    LABO_SUM_MAX = 96;
   }
 
   var sum = Number(general) + Number(required) + Number(select);

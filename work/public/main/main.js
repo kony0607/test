@@ -415,9 +415,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 代わりに初めに取得したcourseValueを使う
     const params = new URLSearchParams(window.location.search);
-    const courseValueFromURL = params.get('course') || '0';
 
-    const query = `course=${encodeURIComponent(courseValueFromURL)}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
+    // const course_value = params.get('course') || '0';
+
+    const query = `course=${nextButton.value}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
+
 
     location.href = `/result/explain.html?${query}`;
   });
@@ -481,23 +483,5 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
-
-  // 「決定」ボタンの処理（単位合計）
-  document.getElementById("next").addEventListener("click", function () {
-  let total = 0;
-  const counted = new Set();
-
-  for (let label in checkboxMap) {
-    const group = checkboxMap[label];
-    if (group.some(cb => cb.checked)) {
-      if (!counted.has(label)) {
-        counted.add(label);
-        const unit = parseInt(group[0].value, 10);
-        total += isNaN(unit) ? 0 : unit;
-      }
-    }
-  }
-
-  alert("合計単位数: " + total + " 単位");
-  });
 });
+
