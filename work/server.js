@@ -57,16 +57,36 @@ app.post('/login', (req, res) => {
         console.log(course_id)
 
          switch (course_id) {
+            case 1:
+              res.sendFile(__dirname + '/public/main/seimei.html')
+              break
+
+            case 2:
+              res.sendFile(__dirname + '/public/main/suubutu.html')
+              break
+
+            case 3:
+              res.sendFile(__dirname + '/public/main/mate.html')
+              break
+            
             case 4:
-              res.sendFile(__dirname + '/public/main1/main.html')
+              res.sendFile(__dirname + '/public/main/kikai.html')
               break
             
             case 5:
-              res.sendFile(__dirname + '/public/main2/main.html')
+              res.sendFile(__dirname + '/public/main/denden.html')
               break
 
             case 6:
               res.sendFile(__dirname + '/public/main/main.html')
+              break
+            
+            case 7:
+              res.sendFile(__dirname + '/public/main/syakan.html')
+              break
+
+            case 8:
+              res.sendFile(__dirname + '/public/main/kagaku.html')
               break
 
             default:
@@ -102,25 +122,6 @@ app.post('/login', (req, res) => {
   //         var couse = results[0].couse_id
 
   //         console.log(`${couse}`)
-
-      //     switch (couse_id) {
-      //       case 4:
-      //         res.sendFile(__dirname + '/public/main1/main.html')
-      //         break
-            
-      //       case 5:
-      //         res.sendFile(__dirname + '/public/main2/main.html')
-      //         break
-
-      //       case 6:
-      //         res.sendFile(__dirname + '/public/main/main.html')
-      //         break
-
-      //       default:
-      //         break
-      //     }
-      //   }
-      // });
 
   //   } else {
   //     console.error('error')
