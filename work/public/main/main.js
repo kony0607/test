@@ -415,9 +415,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 代わりに初めに取得したcourseValueを使う
     const params = new URLSearchParams(window.location.search);
+
     // const course_value = params.get('course') || '0';
 
     const query = `course=${nextButton.value}&general=${general_sub_sum}&required=${required_sub_sum}&select=${select_sub_sum}`;
+
 
     location.href = `/result/explain.html?${query}`;
   });
@@ -481,5 +483,5 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
-
 });
+
