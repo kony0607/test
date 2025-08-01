@@ -4,5 +4,5 @@
 <p>mysqlが開かれるので、use csd2025gr05db</p>
 <p>show tables;</p>
 <dt>テーブルが表示されるので、見たいデータを選ぶ</dt>
-<p>ユーザを見るときは　select * from users</p>
+<p>ユーザを見るときは　select * from users;</p>
 <dt>終了するときは、\q;</dt>
