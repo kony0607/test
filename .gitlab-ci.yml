@@ -12,3 +12,5 @@ build_job:
     paths:
       - node_modules/
     expire_in: 1 week
+  tags: # ここから追加
+    - shell 
